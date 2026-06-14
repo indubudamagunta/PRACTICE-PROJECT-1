@@ -1,0 +1,4 @@
+The project owner is currently building a RAG (Retrieval-Augmented Generation) system.
+The system uses Groq for the LLM "Brain" and ChromaDB for its long-term memory.
+This project is being developed in March 2026.
+The favorite food of the developer is Pizza.
